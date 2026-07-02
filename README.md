@@ -51,11 +51,6 @@ DB_URL='postgresql://...' ROOM_ID=1 ROOM_NAME=504 ./build/classroom_monitor
 
 ```
 ├── src/            # C++ 소스 (main.cpp: 수집 데몬, db_test.cpp: DB 연결 확인)
-├── deploy/         # systemd 유닛, 환경 변수 예시
-├── notes/          # 공부 자료 (환경 설정, 센서·통신, DB, 코드, Grafana)
-├── blog/           # notes 기반 기술 블로그 시리즈 (5편)
-├── legacy/         # 이전 버전 자료 보관
-├── 이미지/          # 문서 첨부 이미지
 └── CMakeLists.txt
 ```
 
